@@ -3,12 +3,12 @@ import streamlit as st
 from ai_business import ask_ai
 
 st.set_page_config(
-    page_title="AI Business Assistant",
+    page_title="AI Server Queries",
     page_icon="🤖",
     layout="centered"
 )
 
-st.title("🤖 AI Business Assistant")
+st.title("🤖 AI Server Queries")
 st.caption("Your AI-powered business growth partner")
 
 st.divider()
