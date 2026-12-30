@@ -13,7 +13,7 @@ st.caption("Your AI-powered business growth partner")
 
 st.divider()
 
-st.subheader("Ask your business question")
+st.subheader("Ask your queries")
 
 question = st.text_area(
     "What would you like help with?",
